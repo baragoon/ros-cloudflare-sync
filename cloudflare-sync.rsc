@@ -17,7 +17,7 @@
     :log info "cloudflare-sync: installed daily scheduler for 03:00"
 }
 
-:local listName "cloudflare"
+:local listName "cloudflare-ips"
 :local tag "cf-auto"
 
 :local cidrKey do={
