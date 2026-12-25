@@ -13,7 +13,7 @@
 
 :if ([:len [/system scheduler find where name="cloudflare-sync"]] = 0) do={
     :local scriptPolicy [/system script get [find where name="cloudflare-sync"] policy]
-    /system scheduler add name="cloudflare-sync" start-time=03:00:00 interval=1d on-event="/system script run cloudflare-sync" policy=$scriptPolicy
+    /system scheduler add name="cloudflare-sync" start-time=03:00:00 interval=1d on-event="cloudflare-sync" policy=$scriptPolicy
     :log info "cloudflare-sync: installed daily scheduler for 03:00"
 }
 
